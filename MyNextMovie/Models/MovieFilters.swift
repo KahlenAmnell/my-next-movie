@@ -1,6 +1,6 @@
 import Foundation
 
-let noYear = 0
+nonisolated let noYear = 0
 let earliestMovieYear = 1880
 let yearsAheadOfToday = 5
 let maxFilterValues = 3
@@ -18,7 +18,7 @@ func yearOfToday() -> Int {
     return Calendar.current.component(.year, from: .now)
 }
 
-let noMovieFilters =MovieFilters(
+let noMovieFilters = MovieFilters(
     genreIds: [], fromYear: noYear, toYear: noYear, people: [], keywords: [], title: "")
 
 func validatedFilters(_ filters: MovieFilters, currentYear: Int) -> MovieFilters {

@@ -1,7 +1,7 @@
 import Foundation
 import SwiftData
 
-enum TMDBAPI {
+nonisolated enum TMDBAPI {
     static let scheme = "https"
     static let host = "api.themoviedb.org"
     // Paths
@@ -238,10 +238,10 @@ func loadTMDBMovieDetails(movieId: Int, cache: ModelContext) async throws -> Mov
 
 // MARK: - Search by filters (AI search)
 
-let tmdbPathDiscoverMovies = "/3/discover/movie"
+nonisolated let tmdbPathDiscoverMovies = "/3/discover/movie"
 let tmdbPathSearchPeople = "/3/search/person"
 let tmdbPathSearchKeywords = "/3/search/keyword"
-let noTMDBId = 0
+nonisolated let noTMDBId = 0
 
 nonisolated struct TMDBRequest: Equatable {
     let path: String
@@ -271,7 +271,7 @@ func searchTMDBMoviesByFilters(_ filters: MovieFilters) async throws -> [Movie] 
     return try await searchMoviesByFilters(filters, fetch: fetchTMDBRequest)
 }
 
-func searchMoviesByFilters(_ filters: MovieFilters, fetch: TMDBFetch) async throws -> [Movie] {
+func searchMoviesByFilters(_ filters: MovieFilters, fetch: @escaping TMDBFetch) async throws -> [Movie] {
     if !filters.title.isEmpty {
         return try await searchMoviesByTitle(filters, fetch: fetch)
     }
@@ -301,7 +301,7 @@ private func searchMoviesByTitle(_ filters: MovieFilters, fetch: TMDBFetch) asyn
     return moviesMatchingFilters(movies, filters)
 }
 
-private func lookUpTMDBIds(path: String, names: [String], fetch: TMDBFetch) async throws
+private func lookUpTMDBIds(path: String, names: [String], fetch: @escaping TMDBFetch) async throws
     -> [Int]
 {
     return try await withThrowingTaskGroup(of: (position: Int, id: Int).self) { group in

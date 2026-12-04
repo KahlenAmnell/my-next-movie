@@ -6,6 +6,24 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		43E2B45030C3030400BCF850 /* storage-migration in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B44130C3030400BCF850 /* storage-migration */; };
+		43E2B45130C3030400BCF850 /* linked-project.json in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B43C30C3030400BCF850 /* linked-project.json */; };
+		43E2B45230C3030400BCF850 /* pooler-url in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B43D30C3030400BCF850 /* pooler-url */; };
+		43E2B45330C3030400BCF850 /* postgres-version in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B43E30C3030400BCF850 /* postgres-version */; };
+		43E2B45430C3030400BCF850 /* storage-version in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B44230C3030400BCF850 /* storage-version */; };
+		43E2B45530C3030400BCF850 /* cli-latest in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B43A30C3030400BCF850 /* cli-latest */; };
+		43E2B45630C3030400BCF850 /* project-ref in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B43F30C3030400BCF850 /* project-ref */; };
+		43E2B45730C3030400BCF850 /* config.toml in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B44D30C3030400BCF850 /* config.toml */; };
+		43E2B45830C3030400BCF850 /* .gitignore in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B44C30C3030400BCF850 /* .gitignore */; };
+		43E2B45930C3030400BCF850 /* gotrue-version in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B43B30C3030400BCF850 /* gotrue-version */; };
+		43E2B45A30C3030400BCF850 /* rest-version in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B44030C3030400BCF850 /* rest-version */; };
+		43E2B45B30C3030400BCF850 /* seed.sql in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B44E30C3030400BCF850 /* seed.sql */; };
+		43E2B45C30C3030400BCF850 /* 20261104171300_create_ai_requests.sql in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B44A30C3030400BCF850 /* 20261104171300_create_ai_requests.sql */; };
+		43E2B45D30C3030400BCF850 /* 20261007214802_create_saved_movies.sql in Resources */ = {isa = PBXBuildFile; fileRef = 43E2B44930C3030400BCF850 /* 20261007214802_create_saved_movies.sql */; };
+		43E2B4E730C33A8100BCF850 /* Supabase in Frameworks */ = {isa = PBXBuildFile; productRef = 43E2B4E630C33A8100BCF850 /* Supabase */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A1000000000000000000C001 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -17,8 +35,23 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		59502A9730B1C7E800B24ED8 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
-		59502A9830B1C80A00B24ED8 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		43E2B3AA30C2FA5A00BCF850 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		43E2B43A30C3030400BCF850 /* cli-latest */ = {isa = PBXFileReference; lastKnownFileType = text; path = "cli-latest"; sourceTree = "<group>"; };
+		43E2B43B30C3030400BCF850 /* gotrue-version */ = {isa = PBXFileReference; lastKnownFileType = text; path = "gotrue-version"; sourceTree = "<group>"; };
+		43E2B43C30C3030400BCF850 /* linked-project.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = "linked-project.json"; sourceTree = "<group>"; };
+		43E2B43D30C3030400BCF850 /* pooler-url */ = {isa = PBXFileReference; lastKnownFileType = text; path = "pooler-url"; sourceTree = "<group>"; };
+		43E2B43E30C3030400BCF850 /* postgres-version */ = {isa = PBXFileReference; lastKnownFileType = text; path = "postgres-version"; sourceTree = "<group>"; };
+		43E2B43F30C3030400BCF850 /* project-ref */ = {isa = PBXFileReference; lastKnownFileType = text; path = "project-ref"; sourceTree = "<group>"; };
+		43E2B44030C3030400BCF850 /* rest-version */ = {isa = PBXFileReference; lastKnownFileType = text; path = "rest-version"; sourceTree = "<group>"; };
+		43E2B44130C3030400BCF850 /* storage-migration */ = {isa = PBXFileReference; lastKnownFileType = text; path = "storage-migration"; sourceTree = "<group>"; };
+		43E2B44230C3030400BCF850 /* storage-version */ = {isa = PBXFileReference; lastKnownFileType = text; path = "storage-version"; sourceTree = "<group>"; };
+		43E2B44430C3030400BCF850 /* auth.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = auth.ts; sourceTree = "<group>"; };
+		43E2B44630C3030400BCF850 /* index.ts */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.typescript; path = index.ts; sourceTree = "<group>"; };
+		43E2B44930C3030400BCF850 /* 20261007214802_create_saved_movies.sql */ = {isa = PBXFileReference; lastKnownFileType = text; path = 20261007214802_create_saved_movies.sql; sourceTree = "<group>"; };
+		43E2B44A30C3030400BCF850 /* 20261104171300_create_ai_requests.sql */ = {isa = PBXFileReference; lastKnownFileType = text; path = 20261104171300_create_ai_requests.sql; sourceTree = "<group>"; };
+		43E2B44C30C3030400BCF850 /* .gitignore */ = {isa = PBXFileReference; lastKnownFileType = text; path = .gitignore; sourceTree = "<group>"; };
+		43E2B44D30C3030400BCF850 /* config.toml */ = {isa = PBXFileReference; lastKnownFileType = text; path = config.toml; sourceTree = "<group>"; };
+		43E2B44E30C3030400BCF850 /* seed.sql */ = {isa = PBXFileReference; lastKnownFileType = text; path = seed.sql; sourceTree = "<group>"; };
 		A1000000000000000000F001 /* MyNextMovie.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MyNextMovie.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1000000000000000000F002 /* MyNextMovieTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MyNextMovieTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A1000000000000000000F003 /* App.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = App.xcconfig; sourceTree = "<group>"; };
@@ -30,9 +63,22 @@
 		A1000000000000000000F00A /* MyNextMovie.xctestplan */ = {isa = PBXFileReference; lastKnownFileType = text; path = MyNextMovie.xctestplan; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		43E2B46030C3092000BCF850 /* Exceptions for "MyNextMovie" folder in "MyNextMovieTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Services/Supabase.swift,
+			);
+			target = A1000000000000000000A002 /* MyNextMovieTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		A1000000000000000000E001 /* MyNextMovie */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				43E2B46030C3092000BCF850 /* Exceptions for "MyNextMovie" folder in "MyNextMovieTests" target */,
+			);
 			path = MyNextMovie;
 			sourceTree = "<group>";
 		};
@@ -48,6 +94,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				43E2B4E730C33A8100BCF850 /* Supabase in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -61,13 +108,85 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		43E2B44330C3030400BCF850 /* .temp */ = {
+			isa = PBXGroup;
+			children = (
+				43E2B43A30C3030400BCF850 /* cli-latest */,
+				43E2B43B30C3030400BCF850 /* gotrue-version */,
+				43E2B43C30C3030400BCF850 /* linked-project.json */,
+				43E2B43D30C3030400BCF850 /* pooler-url */,
+				43E2B43E30C3030400BCF850 /* postgres-version */,
+				43E2B43F30C3030400BCF850 /* project-ref */,
+				43E2B44030C3030400BCF850 /* rest-version */,
+				43E2B44130C3030400BCF850 /* storage-migration */,
+				43E2B44230C3030400BCF850 /* storage-version */,
+			);
+			path = .temp;
+			sourceTree = "<group>";
+		};
+		43E2B44530C3030400BCF850 /* _shared */ = {
+			isa = PBXGroup;
+			children = (
+				43E2B44430C3030400BCF850 /* auth.ts */,
+			);
+			path = _shared;
+			sourceTree = "<group>";
+		};
+		43E2B44730C3030400BCF850 /* movie-filters */ = {
+			isa = PBXGroup;
+			children = (
+				43E2B44630C3030400BCF850 /* index.ts */,
+			);
+			path = "movie-filters";
+			sourceTree = "<group>";
+		};
+		43E2B44830C3030400BCF850 /* functions */ = {
+			isa = PBXGroup;
+			children = (
+				43E2B44530C3030400BCF850 /* _shared */,
+				43E2B44730C3030400BCF850 /* movie-filters */,
+			);
+			path = functions;
+			sourceTree = "<group>";
+		};
+		43E2B44B30C3030400BCF850 /* migrations */ = {
+			isa = PBXGroup;
+			children = (
+				43E2B44930C3030400BCF850 /* 20261007214802_create_saved_movies.sql */,
+				43E2B44A30C3030400BCF850 /* 20261104171300_create_ai_requests.sql */,
+			);
+			path = migrations;
+			sourceTree = "<group>";
+		};
+		43E2B44F30C3030400BCF850 /* supabase */ = {
+			isa = PBXGroup;
+			children = (
+				43E2B44330C3030400BCF850 /* .temp */,
+				43E2B44830C3030400BCF850 /* functions */,
+				43E2B44B30C3030400BCF850 /* migrations */,
+				43E2B44C30C3030400BCF850 /* .gitignore */,
+				43E2B44D30C3030400BCF850 /* config.toml */,
+				43E2B44E30C3030400BCF850 /* seed.sql */,
+			);
+			path = supabase;
+			sourceTree = "<group>";
+		};
+		43E2B4E530C33A6F00BCF850 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		A1000000000000000000D001 = {
 			isa = PBXGroup;
 			children = (
+				43E2B44F30C3030400BCF850 /* supabase */,
 				A1000000000000000000E001 /* MyNextMovie */,
 				A1000000000000000000E002 /* MyNextMovieTests */,
 				A1000000000000000000D003 /* Config */,
 				A1000000000000000000F00A /* MyNextMovie.xctestplan */,
+				43E2B4E530C33A6F00BCF850 /* Frameworks */,
 				A1000000000000000000D002 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -84,8 +203,7 @@
 		A1000000000000000000D003 /* Config */ = {
 			isa = PBXGroup;
 			children = (
-				59502A9730B1C7E800B24ED8 /* Secrets.xcconfig */,
-				59502A9830B1C80A00B24ED8 /* Secrets.xcconfig */,
+				43E2B3AA30C2FA5A00BCF850 /* Secrets.xcconfig */,
 				A1000000000000000000F006 /* Shared.xcconfig */,
 				A1000000000000000000F007 /* Debug.xcconfig */,
 				A1000000000000000000F008 /* Release.xcconfig */,
@@ -170,6 +288,9 @@
 			);
 			mainGroup = A1000000000000000000D001;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				43E2B45E30C3065900BCF850 /* XCRemoteSwiftPackageReference "supabase-swift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A1000000000000000000D002 /* Products */;
 			projectDirPath = "";
@@ -186,6 +307,20 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				43E2B45030C3030400BCF850 /* storage-migration in Resources */,
+				43E2B45130C3030400BCF850 /* linked-project.json in Resources */,
+				43E2B45230C3030400BCF850 /* pooler-url in Resources */,
+				43E2B45330C3030400BCF850 /* postgres-version in Resources */,
+				43E2B45430C3030400BCF850 /* storage-version in Resources */,
+				43E2B45530C3030400BCF850 /* cli-latest in Resources */,
+				43E2B45630C3030400BCF850 /* project-ref in Resources */,
+				43E2B45730C3030400BCF850 /* config.toml in Resources */,
+				43E2B45830C3030400BCF850 /* .gitignore in Resources */,
+				43E2B45930C3030400BCF850 /* gotrue-version in Resources */,
+				43E2B45A30C3030400BCF850 /* rest-version in Resources */,
+				43E2B45B30C3030400BCF850 /* seed.sql in Resources */,
+				43E2B45C30C3030400BCF850 /* 20261104171300_create_ai_requests.sql in Resources */,
+				43E2B45D30C3030400BCF850 /* 20261007214802_create_saved_movies.sql in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -372,6 +507,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		43E2B45E30C3065900BCF850 /* XCRemoteSwiftPackageReference "supabase-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/supabase/supabase-swift";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.5.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		43E2B4E630C33A8100BCF850 /* Supabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 43E2B45E30C3065900BCF850 /* XCRemoteSwiftPackageReference "supabase-swift" */;
+			productName = Supabase;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A10000000000000000000001 /* Project object */;
 }

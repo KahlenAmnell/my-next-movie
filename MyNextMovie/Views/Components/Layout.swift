@@ -22,7 +22,7 @@ let symbolNameSyncing = "arrow.triangle.2.circlepath"
 let symbolNameSynced = "checkmark.circle"
 let symbolNameSearchHistory = "clock.arrow.circlepath"
 let symbolNameWish = "sparkles"
-let symbolNameError ="exclamationmark.triangle"
+let symbolNameError = "exclamationmark.triangle"
 let symbolNameRatingStar = "star.fill"
 
 // SF Symbols of the Cinemas tab.

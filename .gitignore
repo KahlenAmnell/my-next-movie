@@ -69,3 +69,4 @@ build/
 
 # API keys
 Config/Secrets.xcconfig
+node_modules/

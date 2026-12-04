@@ -79,7 +79,7 @@ nonisolated func containsCinema(_ cinemas: [Cinema], cinemaId: String) -> Bool {
 
 // MARK: - Texts and links
 
-private let metersInKilometer = 1000.0
+nonisolated private let metersInKilometer = 1000.0
 
 nonisolated func formattedDistance(_ meters: CLLocationDistance) -> String {
     guard meters != unknownDistance else { return "" }
